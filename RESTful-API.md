@@ -4,7 +4,7 @@ Get all plugins status:
 <br>Get single plugin status:
 <br>`http://127.0.0.1:8081/getModulesStatus/URLsnarf`
 
-<br>Enable Plugin
+<br>Enable plugin
 <br>`http://127.0.0.1:8081/setModulesStatus/URLsnarf/1`
-<br>Disable Plugin
+<br>Disable plugin
 <br>`http://127.0.0.1:8081/setModulesStatus/URLsnarf/0`
