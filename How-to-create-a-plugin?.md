@@ -1,4 +1,4 @@
-# How to create a plugin for FruityProxy?
+# Creating a dummy plugin
 
 Folder structure
 
@@ -9,8 +9,12 @@ Folder structure
 <br>&nbsp;&nbsp;     `|- modules/`
 <br>&nbsp;&nbsp;     `|- plugins/`
 
+<br>MITMproxy Inline Scripts documentation: 
+<br>https://mitmproxy.org/doc/scripting/inlinescripts.html
+<br>Examples: 
+<br>https://github.com/mitmproxy/mitmproxy/tree/master/examples
 
-All plugins are stored in plugins folder, so we create a file called Dummy.py in the plugins folder.
+<br>All plugins are stored in plugins folder, so we create a file called Dummy.py in the plugins folder.
 
 <b>Path</b>: /usr/share/fruitywifi/www/modules/fruityproxy/includes/FruityProxy-master/<b>plugins</b>/
 
@@ -29,8 +33,9 @@ All plugins are stored in plugins folder, so we create a file called Dummy.py in
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`fruityproxy_logger.debug("[Dummy] " + flow.request.host)`
 
 <br>
-    	
-Done, We have our first plugin. Now we need to add the plugin to the config file (fruityproxy.conf)
+<br>Done, We have our first plugin. The plugin will send the requested <b>host</b> to the FruityProxy log file. 
+<br>
+<br>Now we need to add the plugin to the config file (fruityproxy.conf)
 
 <b>Path</b>: /usr/share/fruitywifi/www/modules/fruityproxy/includes/FruityProxy-master/<b>fruityproxy.conf</b>
 
