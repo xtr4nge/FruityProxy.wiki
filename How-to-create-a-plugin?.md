@@ -39,7 +39,7 @@ Folder structure
 
 <b>Path</b>: /usr/share/fruitywifi/www/modules/fruityproxy/includes/FruityProxy-master/<b>fruityproxy.conf</b>
 
-and add the following lines:
+add the following lines:
 
 `[Dummy]`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;`    status = enabled`
