@@ -14,7 +14,7 @@ Folder structure
 <br>Examples: 
 <br>https://github.com/mitmproxy/mitmproxy/tree/master/examples
 
-<br>All plugins are stored in plugins folder, so we create a file called Dummy.py in the plugins folder.
+<br>All plugins are stored in plugins folder, so we create a file called <b>Dummy.py</b> in the plugins folder.
 
 <b>Path</b>: /usr/share/fruitywifi/www/modules/fruityproxy/includes/FruityProxy-master/<b>plugins</b>/
 
@@ -33,7 +33,7 @@ Folder structure
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`fruityproxy_logger.debug("[Dummy] " + flow.request.host)`
 
 <br>
-<br>Done, We have our first plugin. The plugin will send the requested <b>host</b> to the FruityProxy log file. 
+<br>Done, We have our first plugin. The plugin will send the requested <b>host name</b> to the FruityProxy log file. 
 <br>
 <br>Now we need to add the plugin to the config file (fruityproxy.conf)
 
