@@ -1,0 +1,43 @@
+# How to create a plugin for FruityProxy?
+
+Folder structure
+
+`FruityProxy/`
+<br>&nbsp;&nbsp;     `|- content/`
+<br>&nbsp;&nbsp;     `|- core/`
+<br>&nbsp;&nbsp;     `|- logs/`
+<br>&nbsp;&nbsp;     `|- modules/`
+<br>&nbsp;&nbsp;     `|- plugins/`
+
+
+All plugins are stored in plugins folder, so we create a file called Dummy.py in the plugins folder.
+
+<b>Path</b>: /usr/share/fruitywifi/www/modules/fruityproxy/includes/FruityProxy-master/<b>plugins</b>/
+
+
+<br>`# Import Plugin class`
+<br>`from plugins.plugin import Plugin`
+<br>
+<br>`# Import logging`
+<br>`import logging`
+<br>`fruityproxy_logger = logging.getLogger("fruityproxy")`
+<br>
+<br>`# Define the class name and pass Plugin as argument`
+<br>`class Dummy(Plugin):`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;`name = "Dummy" # Assign a name to the plugin`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;`def request(self, flow):`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`fruityproxy_logger.debug("[Dummy] " + flow.request.host)`
+
+<br>
+    	
+Done, We have our first plugin. Now we need to add the plugin to the config file (fruityproxy.conf)
+
+<b>Path</b>: /usr/share/fruitywifi/www/modules/fruityproxy/includes/FruityProxy-master/<b>fruityproxy.conf</b>
+
+and add the following lines:
+
+`[Dummy]`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;`    status = enabled`
+
+
+restart FruityProxy module, and test it ;)
