@@ -1,7 +1,7 @@
 Get all plugins status:
 <br>`http://127.0.0.1:8081/getModulesStatusAll`
 
-Get single plugin status:
+<br>Get single plugin status:
 <br>`http://127.0.0.1:8081/getModulesStatus/URLsnarf`
 
 <br>Enable Plugin
